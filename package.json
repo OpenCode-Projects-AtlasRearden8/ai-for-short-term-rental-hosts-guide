@@ -1,0 +1,17 @@
+{
+  "name": "midnight-host-manual",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A plain-English, local-first manual for Airbnb and Vrbo hosts: midnight messages, turnovers, listing copy, local rules, privacy, and reviews.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test tests/site.test.mjs",
+    "check": "node --test tests/site.test.mjs"
+  }
+}
