@@ -164,7 +164,7 @@ If a guest had a serious problem, do not ask for a review in the same breath as 
 
 ## Platform mechanics in plain English
 
-Platforms differ in response length, editing, and removal rules. Generally:
+Airbnb and Vrbo differ in where public responses appear, how long they can be, and whether they can be edited. Platforms also differ in response length, editing, and removal rules. Generally:
 
 - **Public responses are visible to future guests** and may be shown next to the review. Keep them short and useful.
 - **Private feedback** goes to the guest or host and is not a public response. Use it for specifics that should not be public.

@@ -2,7 +2,7 @@
 
 The turnover is where small hosts lose money quietly. A cleaner misses the hair in the drain, the next guest arrives tired, and the review says “not clean” without mentioning the fourteen things that were right. Or the host rushes a same-day flip, forgets to restock toilet paper, and drives to the unit at 9 p.m. with a pack of rolls. Memory is not a checklist. A checklist is how you get the same result when you are sick, late, or training someone new.
 
-This chapter gives you a reset sequence, room-by-room standards, restock math, a same-day timeline, a cleaner handoff, and photo proof habits. The printable [room-by-room turnover checklist](../site/print/turnover-checklist.html) is the companion page; keep a copy in the cleaning bin.
+This chapter gives you a reset sequence, room-by-room standards, restock math, a same-day timeline, a cleaner handoff, and photo proof habits. The printable [room-by-room turnover checklist](../site/print/turnover-checklist.html) and [restock and par sheet](../site/print/restock-sheet.html) are the companion pages; keep a copy of each in the cleaning bin.
 
 ## Why memory fails
 
@@ -30,7 +30,7 @@ Work from high to low and from dry to wet. Dust ceiling fans, shelves, and light
 
 ### Stage 5: Restock to par
 
-Restock is not “if it looks low.” It is a measured reset to a par level. Count what is there, bring it up to par, and note what you used. The par sheet is in the next section. Keep a restock bin with the exact items so no one has to guess the brand, size, or scent.
+Restock is not “if it looks low.” It is a measured reset to a par level. Count what is there, bring it up to par, and note what you used. The par sheet is in the next section; the printable [restock and par sheet](../site/print/restock-sheet.html) adds counts, linens, safety checks, and a reorder log. Keep a restock bin with the exact items so no one has to guess the brand, size, or scent.
 
 ### Stage 6: Stage and photograph
 
@@ -170,6 +170,6 @@ Build a restock par sheet for a {guest count}-guest unit with these items: {list
 
 ## Make the checklist visible
 
-A checklist in a cloud folder is a document. A checklist clipped to the cleaning bin is a habit. Print two copies: one for the cleaner and one for you. Laminate the restock par sheet and use a dry-erase marker for counts. Review the completed sheet at the end of each month and remove any task that no longer matches the unit. A checklist is a living tool, not a monument.
+A checklist in a cloud folder is a document. A checklist clipped to the cleaning bin is a habit. Print two copies: one for the cleaner and one for you. Laminate the [restock par sheet](../site/print/restock-sheet.html) and use a dry-erase marker for counts. Review the completed sheet at the end of each month and remove any task that no longer matches the unit. A checklist is a living tool, not a monument.
 
 When a guest complains, resist the urge to add twenty new rules. Add one item, test it for a month, and keep it only if it prevents the problem. The goal is not a perfect list. The goal is a repeatable reset that lets you sleep through the night.

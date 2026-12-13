@@ -24,6 +24,8 @@ Read the message once, then sort it before you type.
 | Late checkout | Give a clear yes or no | 30 minutes | Cleaner |
 | Refund demand | Acknowledge, do not promise | 30 minutes | Platform resolution center |
 
+> **Airbnb and Vrbo differ.** Keep urgent logistics in the platform thread so there is a record. Response-time expectations, urgent support, cancellation rules, and review windows change; confirm the current policy in each platform's help center before relying on a specific window. If you also text or call, send a one-line recap in the platform thread.
+
 > **Do not promise money in the first message.** You can say, “I am sorry this happened. I am looking into it now and will send you a clear update by 8 a.m.” Refunds, discounts, and relocation are decisions to make with the facts, not at 12:04 a.m.
 
 ## The message formula that lowers the temperature

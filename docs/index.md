@@ -13,7 +13,7 @@ Most host advice assumes you have a property manager, a cleaning company, and a 
 This manual gives you five practical systems:
 
 - **Guest messages** for the ten issues that wake hosts up, with a triage order and fill-in-the-blank wording.
-- **Turnover checklists** that turn a rushed clean into a repeatable reset, including restock par levels and photo proof.
+- **Turnover checklists and restock sheets** that turn a rushed clean into a repeatable reset, including par levels, linen math, and photo proof.
 - **Listing copy and an audit** so the listing sets honest expectations before a guest books.
 - **Local-rule verification** so you know what to check, where to check it, and how to record it.
 - **Review responses and privacy habits** so public replies stay calm and guest data stays out of the wrong tools.
@@ -22,7 +22,7 @@ This manual gives you five practical systems:
 
 If you are in the middle of an issue, go straight to [Midnight guest messages](midnight-guest-messages.md). Start with the 60-second triage, pick the closest template, and send one clear message with a timeline. Do not send five messages in a row. One calm update beats a stream of apologies.
 
-If you are preparing for the next turnover, open [Turnover checklists](turnover-checklists.md) and print the [room-by-room checklist](../site/print/turnover-checklist.html). Put it in the cleaning bin with a pen. The printable is designed to be marked up, not admired.
+If you are preparing for the next turnover, open [Turnover checklists](turnover-checklists.md) and print the [room-by-room checklist](../site/print/turnover-checklist.html) plus the [restock and par sheet](../site/print/restock-sheet.html). Put both in the cleaning bin with a pen. The printables are designed to be marked up, not admired.
 
 If your calendar is empty and you want more bookings, start with [Listing copy and the audit](listing-copy-and-audit.md). Run the [25-point listing audit](../site/print/listing-audit.html), fix the highest-point gaps first, and change one thing at a time so you can tell what worked.
 
@@ -51,7 +51,7 @@ The same rule applies to photos. A photo of a guest's luggage, a license plate, 
 - [Listing copy and audit](listing-copy-and-audit.md) — honest descriptions, title formulas, photo order, and the 25-point audit.
 - [Local rules and privacy](local-rules-and-privacy.md) — permits, taxes, occupancy, cameras, locks, wifi, and data habits.
 - [Review responses](review-responses.md) — public replies for five-star praise and one-star frustration, plus prompts to remove defensiveness.
-- Printable pages: [turnover checklist](../site/print/turnover-checklist.html), [listing audit](../site/print/listing-audit.html), and [midnight quick card](../site/print/midnight-quick-card.html).
+- Printable pages: [turnover checklist](../site/print/turnover-checklist.html), [restock and par sheet](../site/print/restock-sheet.html), [listing audit](../site/print/listing-audit.html), and [midnight quick card](../site/print/midnight-quick-card.html).
 
 ## What this manual is not
 
@@ -62,7 +62,7 @@ It is also not a promise that every guest can be satisfied. Some stays go wrong 
 ## Your first 30 minutes
 
 1. Open the [midnight quick card](../site/print/midnight-quick-card.html) and fill in your emergency numbers, wifi network name, lockbox location, and cleaner contact. Keep one copy in your car and one in the unit.
-2. Print the [turnover checklist](../site/print/turnover-checklist.html). Walk the unit once with a pen and mark what is missing.
+2. Print the [turnover checklist](../site/print/turnover-checklist.html) and the [restock and par sheet](../site/print/restock-sheet.html). Walk the unit once with a pen and mark what is missing.
 3. Run the [listing audit](../site/print/listing-audit.html) on your phone. Circle the three lowest-scoring sections.
 4. Add one template from [Midnight guest messages](midnight-guest-messages.md) to your phone's text replacement or saved replies.
 5. Set a monthly 20-minute reminder to recheck local rules and update your evidence log.

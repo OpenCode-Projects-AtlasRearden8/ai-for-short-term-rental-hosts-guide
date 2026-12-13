@@ -53,6 +53,7 @@ const DOCS = [
 
 const PRINTABLES = [
   { label: "Turnover checklist", file: "site/print/turnover-checklist.html" },
+  { label: "Restock and par sheet", file: "site/print/restock-sheet.html" },
   { label: "Listing audit", file: "site/print/listing-audit.html" },
   { label: "Midnight quick card", file: "site/print/midnight-quick-card.html" },
 ];

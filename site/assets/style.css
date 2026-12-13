@@ -795,6 +795,10 @@ input:focus-visible {
   );
 }
 
+.lines.short {
+  height: 3rem;
+}
+
 .signoff {
   display: flex;
   flex-wrap: wrap;
@@ -1326,6 +1330,19 @@ input:focus-visible {
 
   .triage-step {
     border-bottom: 1px solid #bbb;
+  }
+
+  .log-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .log-strip {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .lines.short {
+    height: 2.7rem;
   }
 
   .field input {

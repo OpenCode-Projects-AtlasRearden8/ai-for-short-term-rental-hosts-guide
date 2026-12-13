@@ -21,6 +21,7 @@ const CHAPTERS = PAGES.slice(1);
 
 const PRINTABLES = [
   "site/print/turnover-checklist.html",
+  "site/print/restock-sheet.html",
   "site/print/listing-audit.html",
   "site/print/midnight-quick-card.html",
 ];
@@ -131,7 +132,7 @@ test("static site build contains every expected page and no Markdown links", () 
 
 test("every local href and src in the generated site resolves, including anchors", () => {
   const htmlFiles = walk(siteDir).filter((file) => file.endsWith(".html"));
-  assert.ok(htmlFiles.length >= 9, "expected at least six guide pages and three printables");
+  assert.ok(htmlFiles.length >= 10, "expected at least six guide pages and four printables");
 
   for (const file of htmlFiles) {
     const html = fs.readFileSync(file, "utf8");
@@ -174,6 +175,7 @@ test("printables are complete and have enough working checkboxes", () => {
     assert.match(html, /name="viewport"/);
     assert.match(html, /data-print/);
     assert.match(html, /href="\.\.\/assets\/style\.css"/);
+    assert.match(html, /restock-sheet\.html/);
   }
 
   const turnover = read("site/print/turnover-checklist.html");
@@ -183,12 +185,23 @@ test("printables are complete and have enough working checkboxes", () => {
   assert.match(turnover, /Final walk-through/);
   assert.match(turnover, /Smoke and carbon monoxide/);
 
+  const restock = read("site/print/restock-sheet.html");
+  const restockBoxes = (restock.match(/type="checkbox"/g) || []).length;
+  assert.ok(restockBoxes >= 30, `restock sheet has only ${restockBoxes} checkboxes`);
+  assert.match(restock, /Restock and par sheet/);
+  assert.match(restock, /Guest consumables/);
+  assert.match(restock, /Linens and soft goods/);
+  assert.match(restock, /Reorder log/);
+  assert.ok((restock.match(/<tr>/g) || []).length >= 30, "restock sheet is missing table rows");
+
   const audit = read("site/print/listing-audit.html");
   const auditBoxes = (audit.match(/type="checkbox"/g) || []).length;
   assert.ok(auditBoxes >= 75, `listing audit has only ${auditBoxes} score boxes`);
   assert.match(audit, /25-point listing audit/);
   assert.match(audit, /Fix-first planner/);
   assert.match(audit, /90–100/);
+  assert.equal((audit.match(/aria-label="Score 0 for /g) || []).length, 25);
+  assert.doesNotMatch(audit, /aria-label="Score [024]"/);
 
   const card = read("site/print/midnight-quick-card.html");
   assert.match(card, /First 60 seconds/);
@@ -203,6 +216,7 @@ test("README has copy-paste usage commands and credits the LLC", () => {
   assert.match(readme, /npm test/);
   assert.match(readme, /npm run build/);
   assert.match(readme, /python3 -m http\.server 8080 --directory site/);
+  assert.match(readme, /restock-sheet\.html/);
   assert.match(readme, /Asdale Dynamics, LLC/);
   assert.match(readme, /\[LICENSE\]\(LICENSE\)/);
   assert.match(readme, /No package installation is needed/);
